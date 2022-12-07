@@ -17,5 +17,5 @@ My most difficult challenge when implementing this project were:
 
 # Lessons Learned
 The most important topics I learned from this project were:
-*Refer to already known successful work at first to get a through overview.
-*Overlay network interfaces, Lan Setup, Device tree and buildroot setup.
+* Refer to already known successful work at first to get a through overview.
+* Overlay network interfaces, Lan Setup, Device tree and buildroot setup.
