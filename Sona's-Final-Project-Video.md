@@ -2,7 +2,7 @@
 This page provides an overview of Sona's contribution to the AESD Final Project
 
 # Video Outline
-Todo : https://drive.google.com/file/d/1-xEqkTmPZGAIluC-L1cRvGbqpjylmW3N/view?usp=share_link
+https://drive.google.com/file/d/1-xEqkTmPZGAIluC-L1cRvGbqpjylmW3N/view?usp=share_link
 
 The video demonstrates:
 * Setup the buildroot configuration to enable communication with UART and I2C.
