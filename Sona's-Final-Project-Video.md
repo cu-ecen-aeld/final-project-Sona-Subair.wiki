@@ -5,7 +5,7 @@ This page provides an overview of Sona's contribution to the AESD Final Project
 Todo : Video link
 
 The video demonstrates:
-* Setup the buildroot configuration to enable communication with pin interfaces for UART and I2C.
+* Setup the buildroot configuration to enable communication with UART and I2C.
 * Establish successful socket communication between server and client beaglebone to display values to user.
 * Setting up Lan communication.
 
